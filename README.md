@@ -1,3 +1,5 @@
+> **Archived.** Development moved to [X for Mac](https://github.com/bcharleson/x-macos). Installed copies update in place through the existing Sparkle feed and become that client. This repository is read-only.
+
 # GrokChat - Native macOS Client for xAI Grok
 
 A beautiful, native SwiftUI macOS application for interacting with xAI's Grok AI model.
